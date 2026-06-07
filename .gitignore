@@ -1,0 +1,27 @@
+# Dataset files (large, not needed in repo)
+dataset/
+
+# CatBoost training artifacts
+catboost_info/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Model files (if large)
+*.pkl
+*.joblib
+*.model
